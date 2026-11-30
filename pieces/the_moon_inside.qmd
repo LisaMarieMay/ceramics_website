@@ -1,13 +1,10 @@
 ---
 title: "The Moon Inside"
 image: "../images/moon-mug-1.jpg"
-categories: [mugs, sgraffito, available for purchase]
+categories: [mugs, sgraffito]
 date: 2026-05-21
 lightbox: true
 ---
-Available — email me at lisa@lisamayceramics.com to purchase.
-
-Price: $25
 
 ![](../images/moon-mug-1.jpg){group="moon-mug" fig-alt="moon-mug, inside view"}
 

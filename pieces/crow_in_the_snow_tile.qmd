@@ -2,13 +2,10 @@
 title: "Crow in the Snow Tile"
 image: "../images/crow-in-the-snow-2.jpg"
 image-position: top
-categories: [crows, sgraffito,available for purchase]
+categories: [crows, sgraffito]
 date: 2026-11-02
 lightbox: true
 ---
-
-Available for Purchase  
-Price: ~~$195~~ SOLD
 
 ![](../images/crow-in-the-snow-2.jpg){group="crow-in-the-snow" fig-alt="crow in the snow tile, detail view"}
 

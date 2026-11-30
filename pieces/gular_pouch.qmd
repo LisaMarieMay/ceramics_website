@@ -5,11 +5,6 @@ categories: [sgraffito, crows, mugs, available for purchase]
 date: 2026-01-06
 lightbox: true
 ---
-Available — email me at lisa@lisamayceramics.com to purchase.
-
-Price: $30  
-Volume: 12 oz
-
 ![](../images/gular-pouch-finished.jpg){group="gular_pouch" fig-alt="What's in Your Gular Pouch?"}
 
 I've watched "my crows" a lot (obviously) and noticed that sometimes they'd put whole cashews in their mouths, while other times they'd peck apart the cashew and eat small pieces. 
