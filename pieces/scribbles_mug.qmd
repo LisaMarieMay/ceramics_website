@@ -2,14 +2,10 @@
 title: "Scribbles Mug"
 image: "../images/scribbles-mug-1.jpg"
 image-position: top
-categories: [mugs, available for purchase]
+categories: [mugs]
 date: 2026-11-01
 lightbox: true
 ---
-
-Available — email me at lisa@lisamayceramics.com to purchase.
-
-Price: $30  
 Volume: 12 oz
 
 ![](../images/scribbles-mug-1.jpg){group="scribbles-mug" fig-alt="front view - scribbles mug"}

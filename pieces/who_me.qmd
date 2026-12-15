@@ -1,13 +1,10 @@
 ---
 title: "Who Me?"
 image: "../images/who_me.jpg" 
-categories: [sgraffito, crows, plates, available for purchase]
+categories: [sgraffito, crows, plates]
 date: 2025-12-15
 lightbox: true
 ---
-Available — email me at lisa@lisamayceramics.com to purchase.
-
-Price: $15
 
 ![](../images/who_me.jpg){group="who_me" fig-alt="Who Me?"}
 

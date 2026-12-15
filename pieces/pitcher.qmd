@@ -2,15 +2,10 @@
 title: "Pitcher"
 image: "../images/pitcher-1.jpg"
 image-position: top
-categories: [sgraffito, available for purchase]
+categories: [sgraffito]
 date: 2026-01-19
 lightbox: true
 ---
-
-Available — email me at lisa@lisamayceramics.com to purchase.
-
-Price: $15 
-
 
 ![](../images/pitcher-1.jpg){group="pitcher" fig-alt="front view - pitcher"}
 
