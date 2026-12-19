@@ -1,0 +1,15 @@
+/* Only loaded on the cookies page — strips the ceramics-site chrome
+   so the QR landing page looks standalone. */
+.navbar,
+#quarto-margin-sidebar,
+.page-footer,
+.quarto-title-meta,
+#quarto-back-to-top {
+  display: none !important;
+}
+
+/* Reclaim the space the hidden navbar/footer occupied */
+#quarto-content {
+  padding-top: 1rem;
+  min-height: unset;
+}

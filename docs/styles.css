@@ -225,6 +225,16 @@ figure figcaption {
   }
 }
 
+/* --- 10. COOKIES PAGE (Lane's flyer, QR landing page) --- */
+.cookies-flyer {
+  display: block;
+  margin: 0 auto;
+  max-width: 640px;
+  width: 100%;
+  height: auto;
+  border-radius: 4px;
+}
+
 /* Keep the MailerLite embed inside narrow columns (subscribe sidebar) */
 .ml-embedded,
 .ml-embedded iframe,

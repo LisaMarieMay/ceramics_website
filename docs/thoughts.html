@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.10.18">
+<meta name="generator" content="quarto-1.11.9">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
@@ -41,18 +41,19 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-listing/quarto-listing.js"></script>
 <script src="site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
 <script src="site_libs/quarto-html/popper.min.js"></script>
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="site_libs/quarto-html/anchor.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-b85bc7c33db8c58e0ec93c3465666fed.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-447e42e69aaa9833c0ba1b986f430b20.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-54ab99753e15d4e96f099e832d90a786.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-9640a1c5956cd01261c7190ba495ce35.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-54ab99753e15d4e96f099e832d90a786.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-94c8832ab923920f132df06e76e4966c.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-4882fd61445decf5039fd94db0b7fe00.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-94c8832ab923920f132df06e76e4966c.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -102,12 +103,6 @@ ul.task-list li input[type="checkbox"] {
       window['quarto-listing-loaded']();
     }
   });
-
-  window.addEventListener('hashchange',() => {
-    if (window['quarto-listing-loaded']) {
-      window['quarto-listing-loaded']();
-    }
-  })
   </script>
 <!-- MailerLite Universal -->
 <script>
@@ -152,19 +147,18 @@ window.Quarto = {
 <link rel="stylesheet" href="styles.css">
 </head>
 
-<body class="nav-sidebar docked nav-fixed quarto-light">
+<body class="nav-sidebar docked nav-fixed quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top">
-    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark" aria-label="Site">
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
     <a class="navbar-brand" href="./index.html">
     <span class="navbar-title">Lisa May Ceramics</span>
     </a>
   </div>
-            <div id="quarto-search" class="" title="Search"></div>
-          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
   <span class="navbar-toggler-icon"></span>
 </button>
           <div class="collapse navbar-collapse" id="navbarCollapse">
@@ -193,15 +187,16 @@ window.Quarto = {
           </div> <!-- /navcollapse -->
             <div class="quarto-navbar-tools">
 </div>
+            <div id="quarto-search" class="" title="Search"></div>
       </div> <!-- /container-fluid -->
     </nav>
-  <nav class="quarto-secondary-nav">
+  <nav class="quarto-secondary-nav" aria-label="Toolbar">
     <div class="container-fluid d-flex">
       <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
         <i class="bi bi-layout-text-sidebar-reverse"></i>
       </button>
-        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./thoughts.html">All Thoughts</a></li></ol></nav>
-        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        <nav class="quarto-page-breadcrumbs" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./thoughts.html">All Thoughts</a></li></ol></nav>
+        <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
         </a>
     </div>
   </nav>
@@ -209,7 +204,7 @@ window.Quarto = {
 <!-- content -->
 <div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
 <!-- sidebar -->
-  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation docked overflow-auto">
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation docked overflow-auto" aria-label="Section">
     <div class="sidebar-menu-container"> 
     <ul class="list-unstyled mt-1">
         <li class="sidebar-item">
@@ -293,7 +288,7 @@ window.Quarto = {
         
     </div>
 <!-- main -->
-<main class="content" id="quarto-document-content">
+<main class="content" id="quarto-document-content" tabindex="-1">
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
@@ -321,242 +316,264 @@ window.Quarto = {
 
 <div class="quarto-listing quarto-listing-container-default" id="listing-listing">
 <div class="list quarto-listing-default">
-<div class="quarto-post image-right" data-index="0" data-listing-date-sort="1793606400000" data-listing-file-modified-sort="1793741845223" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="30">
-<div class="thumbnail"><a href="./thoughts/book.html" class="no-external">
+<div class="quarto-post image-right" data-index="0" data-listing-date-sort="1793606400000" data-listing-file-modified-sort="1797613282489" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="30">
+<div class="thumbnail"><a href="./thoughts/book.html" class="no-external-icon">
 
 <p class="card-img-top"><img loading='lazy' src="images/book.jpg" alt="new book - The Cultural Lives of Dolphins and Whales"  class="thumbnail-image card-img"/></p>
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="./thoughts/book.html" class="no-external">Look what I just got</a>
+<a href="./thoughts/book.html" class="no-external-icon">Look what I just got</a>
 </h3>
-<div class="delink listing-description"><a href="./thoughts/book.html" class="no-external">
+<div class="listing-description">
+<a href="./thoughts/book.html" class="no-external-icon">
 Written for an academic audience, incredibly dry. Can’t wait to fall asleep to it, in the best way.
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="./thoughts/book.html" class="no-external">
+<a href="./thoughts/book.html" class="no-external-icon">
 <div class="listing-date">
 Nov 2, 2026
 </div>
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="1" data-listing-date-sort="1792306800000" data-listing-file-modified-sort="1792382073235" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="108">
-<div class="thumbnail"><a href="./thoughts/mist.html" class="no-external">
+<div class="quarto-post image-right" data-index="1" data-listing-date-sort="1792306800000" data-listing-file-modified-sort="1797613282490" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="108">
+<div class="thumbnail"><a href="./thoughts/mist.html" class="no-external-icon">
 
 <p class="card-img-top"><img loading='lazy' src="images/mist.jpg" alt="Heceta beach, good sunbeams through mist"  class="thumbnail-image card-img"/></p>
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="./thoughts/mist.html" class="no-external">Mist</a>
+<a href="./thoughts/mist.html" class="no-external-icon">Mist</a>
 </h3>
-<div class="delink listing-description"><a href="./thoughts/mist.html" class="no-external">
+<div class="listing-description">
+<a href="./thoughts/mist.html" class="no-external-icon">
 Okay, so my way of adding shadows to a clay painting after the bisque fire worked. Could it work for mist, too?
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="./thoughts/mist.html" class="no-external">
+<a href="./thoughts/mist.html" class="no-external-icon">
 <div class="listing-date">
 Oct 18, 2026
 </div>
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="2" data-listing-date-sort="1790233200000" data-listing-file-modified-sort="1790348924169" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="77">
-<div class="thumbnail"><a href="./thoughts/crows-walking.html" class="no-external">
+<div class="quarto-post image-right" data-index="2" data-listing-date-sort="1790233200000" data-listing-file-modified-sort="1797613282490" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="77">
+<div class="thumbnail"><a href="./thoughts/crows-walking.html" class="no-external-icon">
 
 <p class="card-img-top"><img loading='lazy' src="images/crow_walking.png" alt="photo of a crow just walking along a roof"  class="thumbnail-image card-img"/></p>
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="./thoughts/crows-walking.html" class="no-external">Crows Walking</a>
+<a href="./thoughts/crows-walking.html" class="no-external-icon">Crows Walking</a>
 </h3>
-<div class="delink listing-description"><a href="./thoughts/crows-walking.html" class="no-external">
+<div class="listing-description">
+<a href="./thoughts/crows-walking.html" class="no-external-icon">
 <em>Crows Walking</em> is the name of my next album, my next book, whatever. It’s all I really want to think about and draw. What is it I love so much about them walking around? I…
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="./thoughts/crows-walking.html" class="no-external">
+<a href="./thoughts/crows-walking.html" class="no-external-icon">
 <div class="listing-date">
 Sep 24, 2026
 </div>
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="3" data-listing-date-sort="1788246000000" data-listing-file-modified-sort="1790189465174" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="46">
-<div class="thumbnail"><a href="./thoughts/blue-root.html" class="no-external">
+<div class="quarto-post image-right" data-index="3" data-listing-date-sort="1788246000000" data-listing-file-modified-sort="1797613282489" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="46">
+<div class="thumbnail"><a href="./thoughts/blue-root.html" class="no-external-icon">
 
 <p class="card-img-top"><img loading='lazy' src="images/blue-root.webp" alt="print of a blue root with a face on it"  class="thumbnail-image card-img"/></p>
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="./thoughts/blue-root.html" class="no-external">Blue Root</a>
+<a href="./thoughts/blue-root.html" class="no-external-icon">Blue Root</a>
 </h3>
-<div class="delink listing-description"><a href="./thoughts/blue-root.html" class="no-external">
+<div class="listing-description">
+<a href="./thoughts/blue-root.html" class="no-external-icon">
 Somebody in Northern Italy made this around 1500. It feels like something weird a friend would make now. Why does that make me want to cry? I love it so much.
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="./thoughts/blue-root.html" class="no-external">
+<a href="./thoughts/blue-root.html" class="no-external-icon">
 <div class="listing-date">
 Sep 1, 2026
 </div>
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="4" data-listing-date-sort="1787468400000" data-listing-file-modified-sort="1793663312168" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="63">
-<div class="thumbnail"><a href="./thoughts/snowy-owl-stripes.html" class="no-external">
+<div class="quarto-post image-right" data-index="4" data-listing-date-sort="1787468400000" data-listing-file-modified-sort="1797613282490" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="63">
+<div class="thumbnail"><a href="./thoughts/snowy-owl-stripes.html" class="no-external-icon">
 
 <p class="card-img-top"><img loading='lazy' src="images/Snowy_Landing-scaled.webp" alt="Snow owl with wings spread, you can see these stripppppezzzzz"  class="thumbnail-image card-img"/></p>
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="./thoughts/snowy-owl-stripes.html" class="no-external">These Stripes</a>
+<a href="./thoughts/snowy-owl-stripes.html" class="no-external-icon">These Stripes</a>
 </h3>
-<div class="delink listing-description"><a href="./thoughts/snowy-owl-stripes.html" class="no-external">
+<div class="listing-description">
+<a href="./thoughts/snowy-owl-stripes.html" class="no-external-icon">
 I’ve been looking at snowy owls recently. These stripes, y’all. So fierce and female*. Like Coco Chanel in 1928. I can’t stop thinking about them.
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="./thoughts/snowy-owl-stripes.html" class="no-external">
+<a href="./thoughts/snowy-owl-stripes.html" class="no-external-icon">
 <div class="listing-date">
 Aug 23, 2026
 </div>
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="5" data-listing-date-sort="1782975600000" data-listing-file-modified-sort="1792896992596" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="46">
-<div class="thumbnail"><a href="./thoughts/clay-and-cows.html" class="no-external">
+<div class="quarto-post image-right" data-index="5" data-listing-date-sort="1782975600000" data-listing-file-modified-sort="1797613282489" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="46">
+<div class="thumbnail"><a href="./thoughts/clay-and-cows.html" class="no-external-icon">
 
 <p class="card-img-top"><img loading='lazy' src="images/hand-inside.jpg" alt="my hand inside a piece"  class="thumbnail-image card-img"/></p>
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="./thoughts/clay-and-cows.html" class="no-external">Clay and Cows</a>
+<a href="./thoughts/clay-and-cows.html" class="no-external-icon">Clay and Cows</a>
 </h3>
-<div class="delink listing-description"><a href="./thoughts/clay-and-cows.html" class="no-external">
+<div class="listing-description">
+<a href="./thoughts/clay-and-cows.html" class="no-external-icon">
 I was smoothing out the inside of a piece, just going by feel.
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="./thoughts/clay-and-cows.html" class="no-external">
+<a href="./thoughts/clay-and-cows.html" class="no-external-icon">
 <div class="listing-date">
 Jul 2, 2026
 </div>
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="6" data-listing-date-sort="1776668400000" data-listing-file-modified-sort="1792898027168" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="325">
-<div class="thumbnail"><a href="./thoughts/printing.html" class="no-external">
+<div class="quarto-post image-right" data-index="6" data-listing-date-sort="1776668400000" data-listing-file-modified-sort="1797613282490" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="325">
+<div class="thumbnail"><a href="./thoughts/printing.html" class="no-external-icon">
 
 <p class="card-img-top"><img loading='lazy' src="images/Riverside.webp" alt="Beautiful linocut print from Whitaker Printmakers"  class="thumbnail-image card-img"/></p>
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="./thoughts/printing.html" class="no-external">Clay and Printmaking</a>
+<a href="./thoughts/printing.html" class="no-external-icon">Clay and Printmaking</a>
 </h3>
-<div class="delink listing-description"><a href="./thoughts/printing.html" class="no-external">
+<div class="listing-description">
+<a href="./thoughts/printing.html" class="no-external-icon">
 There’s a natural connection between printmaking and sgraffito. The blocky, flat boldness of a linocut translates almost perfectly into sgraffito. Both are relief…
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="./thoughts/printing.html" class="no-external">
+<a href="./thoughts/printing.html" class="no-external-icon">
 <div class="listing-date">
 Apr 20, 2026
 </div>
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="7" data-listing-date-sort="1775545200000" data-listing-file-modified-sort="1775619306653" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="22">
-<div class="thumbnail"><a href="./thoughts/nose.html" class="no-external">
+<div class="quarto-post image-right" data-index="7" data-listing-date-sort="1775545200000" data-listing-file-modified-sort="1797613282490" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="22">
+<div class="thumbnail"><a href="./thoughts/nose.html" class="no-external-icon">
 
 <p class="card-img-top"><img loading='lazy' src="images/blow-hole.jpg" alt="A humpback whale nostril is basically a nose"  class="thumbnail-image card-img"/></p>
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="./thoughts/nose.html" class="no-external">It’s Just a Nose</a>
+<a href="./thoughts/nose.html" class="no-external-icon">It’s Just a Nose</a>
 </h3>
-<div class="delink listing-description"><a href="./thoughts/nose.html" class="no-external">
+<div class="listing-description">
+<a href="./thoughts/nose.html" class="no-external-icon">
 Have you looked at a humpback whale blow hole recently?
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="./thoughts/nose.html" class="no-external">
+<a href="./thoughts/nose.html" class="no-external-icon">
 <div class="listing-date">
 Apr 7, 2026
 </div>
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="8" data-listing-date-sort="1775372400000" data-listing-file-modified-sort="1788583979523" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="11">
-<div class="thumbnail"><a href="./thoughts/perfect-fit.html" class="no-external">
+<div class="quarto-post image-right" data-index="8" data-listing-date-sort="1775372400000" data-listing-file-modified-sort="1797613282490" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="11">
+<div class="thumbnail"><a href="./thoughts/perfect-fit.html" class="no-external-icon">
 
 <p class="card-img-top"><img loading='lazy' src="images/perfect_fit.jpg" alt="easter egg fitting perfectly in crow statue's foot"  class="thumbnail-image card-img"/></p>
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="./thoughts/perfect-fit.html" class="no-external">Perfect Fit</a>
+<a href="./thoughts/perfect-fit.html" class="no-external-icon">Perfect Fit</a>
 </h3>
-<div class="delink listing-description"><a href="./thoughts/perfect-fit.html" class="no-external">
+<div class="listing-description">
+<a href="./thoughts/perfect-fit.html" class="no-external-icon">
 Hahhahah perfect fit.
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="./thoughts/perfect-fit.html" class="no-external">
+<a href="./thoughts/perfect-fit.html" class="no-external-icon">
 <div class="listing-date">
 Apr 5, 2026
 </div>
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="9" data-listing-date-sort="1775199600000" data-listing-file-modified-sort="1792897407064" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="577">
-<div class="thumbnail"><a href="./thoughts/the_ideal_mug.html" class="no-external">
+<div class="quarto-post image-right" data-index="9" data-listing-date-sort="1775199600000" data-listing-file-modified-sort="1797613282490" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="577">
+<div class="thumbnail"><a href="./thoughts/the_ideal_mug.html" class="no-external-icon">
 
 <p class="card-img-top"><img loading='lazy' src="images/ideal_mug_cylinder.jpg" alt="A small clay cylinder held in one hand — the starting point"  class="thumbnail-image card-img"/></p>
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="./thoughts/the_ideal_mug.html" class="no-external">The Ideal Mug</a>
+<a href="./thoughts/the_ideal_mug.html" class="no-external-icon">The Ideal Mug</a>
 </h3>
-<div class="delink listing-description"><a href="./thoughts/the_ideal_mug.html" class="no-external">
+<div class="listing-description">
+<a href="./thoughts/the_ideal_mug.html" class="no-external-icon">
 At a work dinner recently, I got into a conversation about the ideal mug.
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="./thoughts/the_ideal_mug.html" class="no-external">
+<a href="./thoughts/the_ideal_mug.html" class="no-external-icon">
 <div class="listing-date">
 Apr 3, 2026
 </div>
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="10" data-listing-date-sort="1766390400000" data-listing-file-modified-sort="1793740877905" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="187">
-<div class="thumbnail"><a href="./thoughts/colored-clay.html" class="no-external">
+<div class="quarto-post image-right" data-index="10" data-listing-date-sort="1766390400000" data-listing-file-modified-sort="1797613282490" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="187">
+<div class="thumbnail"><a href="./thoughts/colored-clay.html" class="no-external-icon">
 
 <p class="card-img-top"><img loading='lazy' src="images/mason_stain_instagram.png" alt="Instagram post showing mason stain mugs"  class="thumbnail-image card-img"/></p>
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="./thoughts/colored-clay.html" class="no-external">Colored Clay</a>
+<a href="./thoughts/colored-clay.html" class="no-external-icon">Colored Clay</a>
 </h3>
-<div class="delink listing-description"><a href="./thoughts/colored-clay.html" class="no-external">
+<div class="listing-description">
+<a href="./thoughts/colored-clay.html" class="no-external-icon">
 Aaauuuugh how can I explain how interested I am in the rows of tiny envelopes of color at clay supply stores??
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="./thoughts/colored-clay.html" class="no-external">
+<a href="./thoughts/colored-clay.html" class="no-external-icon">
 <div class="listing-date">
 Dec 22, 2025
 </div>
@@ -644,7 +661,8 @@ Dec 22, 2025
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
       // Inspect non-navigation links and adorn them if external
-     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
       for (var i=0; i<links.length; i++) {
         const link = links[i];
         if (!isInternal(link.href)) {
@@ -653,8 +671,69 @@ Dec 22, 2025
           if (link.dataset.originalHref !== undefined) {
             link.href = link.dataset.originalHref;
           }
+          if (!link.classList.contains('no-external-icon')) {
+          }
         }
       }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
     function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
       const config = {
         allowHTML: true,
@@ -668,6 +747,7 @@ Dec 22, 2025
         interactiveBorder: 10,
         theme: 'quarto',
         placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
       };
       if (contentFn) {
         config.content = contentFn;
@@ -830,44 +910,54 @@ Dec 22, 2025
           const lineIds = lines.map((line) => {
             return targetCell + "-" + line;
           })
-          let top = null;
-          let height = null;
-          let parent = null;
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
           if (lineIds.length > 0) {
-              //compute the position of the single el (top and bottom and make a div)
-              const el = window.document.getElementById(lineIds[0]);
-              top = el.offsetTop;
-              height = el.offsetHeight;
-              parent = el.parentElement.parentElement;
-            if (lineIds.length > 1) {
-              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
-              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
-              height = bottom - top;
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
             }
-            if (top !== null && height !== null && parent !== null) {
-              // cook up a div (if necessary) and position it 
-              let div = window.document.getElementById("code-annotation-line-highlight");
-              if (div === null) {
-                div = window.document.createElement("div");
-                div.setAttribute("id", "code-annotation-line-highlight");
-                div.style.position = 'absolute';
-                parent.appendChild(div);
-              }
-              div.style.top = top - 2 + "px";
-              div.style.height = height + 4 + "px";
-              div.style.left = 0;
-              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
-              if (gutterDiv === null) {
-                gutterDiv = window.document.createElement("div");
-                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
-                gutterDiv.style.position = 'absolute';
-                const codeCell = window.document.getElementById(targetCell);
-                const gutter = codeCell.querySelector('.code-annotation-gutter');
-                gutter.appendChild(gutterDiv);
-              }
-              gutterDiv.style.top = top - 2 + "px";
-              gutterDiv.style.height = height + 4 + "px";
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
             }
+            placeBand(gutterDiv, el, lastEl);
             selectedAnnoteEl = annoteEl;
           }
         };
@@ -965,6 +1055,9 @@ Dec 22, 2025
       }
     }
   });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
   </script>
 </div> <!-- /content -->
 <footer class="footer">
